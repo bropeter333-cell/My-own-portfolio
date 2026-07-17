@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium interactive personal portfolio showcasing award-winning UI/UX design and creative frontend engineering.">
+    <meta name="keywords" content="Portfolio, Frontend Developer, UI/UX Designer, Web Developer, React, JavaScript">
+    <meta name="author" content="Creative Professional">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Creative Developer & Designer Portfolio">
+    <meta property="og:description" content="Premium interactive personal portfolio showcasing creative engineering.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Creative Developer & Designer Portfolio">
+    <meta property="twitter:description" content="Premium interactive personal portfolio showcasing creative engineering.">
+
+    <title>Portfolio | Premium Creative Developer & Designer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Custom Cursor Glow -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Loading Excellence</p>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header id="main-header">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-accent">&lt;</span>Creative<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-menu">
+                <a href="#hero" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#services" class="nav-item">Services</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#experience" class="nav-item">Experience</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" aria-label="Toggle Theme" class="theme-btn">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m2.828 0l-.707-.707m12.728-12.728l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                </button>
+
+                <!-- Hamburger Menu -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-parallax-bg"></div>
+            <div class="hero-overlay"></div>
+            
+            <!-- Animated Background Particles -->
+            <div class="particles-container">
+                <div class="particle p-1"></div>
+                <div class="particle p-2"></div>
+                <div class="particle p-3"></div>
+            </div>
+
+            <div class="hero-content container">
+                <span class="hero-subtitle reveal">Welcome to my universe</span>
+                <h1 class="hero-title reveal">Hi, I'm <span class="gradient-text">Osei Kwame Despite</span></h1>
+                <h2 class="hero-typing reveal">I am a <span id="typing-target" class="accent-text"></span><span class="typed-cursor">|</span></h2>
+                <p class="hero-desc reveal">I build high-performance, award-winning web applications and craft pixel-perfect user journeys that combine computational power with beautiful digital layouts.</p>
+                
+                <div class="hero-btns reveal">
+                    <a href="#contact" class="btn btn-primary ripple-btn">Hire Me</a>
+                    <a href="#" class="btn btn-secondary ripple-btn" download>Download CV</a>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-down" aria-label="Scroll to About Section">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll Down</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">My Professional Journey</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-img-container reveal-left">
+                        <div class="about-img-wrapper">
+                            <!-- Premium Placeholder (Replace with your own image URL) -->
+                            <img src="peter.jpg" class="about-img" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="about-details reveal-right">
+                        <h3 class="about-subtitle">Fusing Code, Logic, and Aesthetics</h3>
+                        <p class="about-text">
+                            With over a decade of production experience, I balance design thinking with clean, robust system architecture. I specialize in building highly scalable frontends, modular component design patterns, and fluid interactive motions that boost conversions.
+                        </p>
+                        <p class="about-text">
+                            Whether writing micro-frontends or structuring UI libraries, my goal remains the same: creating software that feels exceptionally organic, blindingly fast, and fundamentally intuitive.
+                        </p>
+
+                        <!-- Statistics Grid -->
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <h4 class="stat-num" data-target="15">0</h4>
+                                <p class="stat-label">Years Experience</p>
+                            </div>
+                            <div class="stat-card">
+                                <h4 class="stat-num" data-target="120">0</h4>
+                                <p class="stat-label">Projects Completed</p>
+                            </div>
+                            <div class="stat-card">
+                                <h4 class="stat-num" data-target="80">0</h4>
+                                <p class="stat-label">Happy Clients</p>
+                            </div>
+                            <div class="stat-card">
+                                <h4 class="stat-num" data-target="18">0</h4>
+                                <p class="stat-label">Certifications</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Expertise</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Skill Card 1 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon-wrapper html-icon">
+                            <svg class="skill-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.9 21.2L12 24 3.4 21.2zm15.4 17l.5-5.2H7.2l-.2-2.3h10.3l.2-2.3H6.8L6.4 5h13.9l-.8 9.3-7.5 2.1-7.5-2.1-.5-5.1h2.2l.3 3 5.5 1.5z"/></svg>
+                        </div>
+                        <h3 class="skill-name">HTML5</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-progress="98%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 2 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon-wrapper css-icon">
+                            <svg class="skill-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.9 21.2L12 24 3.4 21.2L5 5h14l-.2 2.3H7.4l.2 2.3h10.1l-.8 8.1-4.9 1.3-4.9-1.3-.3-3.3h2.2l.1 1.3 2.9.8 2.9-.8.3-3.2H6.5z"/></svg>
+                        </div>
+                        <h3 class="skill-name">CSS3 / SASS</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-progress="95%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 3 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon-wrapper js-icon">
+                            <svg class="skill-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0zm20 18.2c0 1-.7 1.8-1.8 1.8-1 0-1.7-.6-1.7-1.8H15c0 2 1.5 3.3 3.3 3.3 2 0 3.2-1.2 3.2-3.3V11h-1.5zm-5-3.8c0-1.6-1-2.4-2.6-2.4H11V18h1.4c1.6 0 2.6-.8 2.6-2.4v-1.2z"/></svg>
+                        </div>
+                        <h3 class="skill-name">JavaScript</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-progress="92%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 4 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon-wrapper react-icon">
+                            <svg class="skill-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 10.1c.7 0 1.3.4 1.7 1 .3.5.3 1.1 0 1.6-.4.6-1 1-1.7 1s-1.3-.4-1.7-1c-.3-.5-.3-1.1 0-1.6.4-.6 1-1 1.7-1zm12 1.9c0-1.1-2.1-2.1-5.3-2.8 1-2.3 1.2-4.4.4-5.2-.8-.8-2.9-.6-5.2.4-1-3-2.6-4.4-4.1-4.4S7.1 1.4 6.1 4.4c-2.3-1-4.4-1.2-5.2-.4-.8.8-.6 2.9.4 5.2-3 1-4.4 2.6-4.4 4.1s1.4 3.1 4.4 4.1c-1 2.3-1.2 4.4-.4 5.2.5.5 1.3.6 2.4.4.8 1 1.8 1.7 2.8 2.2 1 3 2.6 4.4 4.1 4.4s3.1-1.4 4.1-4.4c2.3 1 4.4 1.2 5.2.4.8-.8.6-2.9-.4-5.2 3-1 4.4-2.6 4.4-4.1zm-12 5.5c-3 0-5.5-2.5-5.5-5.5s2.5-5.5 5.5-5.5 5.5 2.5 5.5 5.5-2.5 5.5-5.5 5.5z"/></svg>
+                        </div>
+                        <h3 class="skill-name">React / Next.js</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-progress="90%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 5 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon-wrapper node-icon">
+                            <svg class="skill-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L2.7 5.4v10.8L12 24l9.3-5.4V5.4L12 0zm0 2.2l7.5 4.3v4.2c-2.2-.6-4.6-.3-6.1 1.3-1.4-1.6-3.8-1.9-6.1-1.3V6.5l7.5-4.3zm-7.5 13V10c1.7-.1 3.2.7 4 2.1-.8 1.4-2.3 2.2-4 2.1zm7.5 6.6l-7.5-4.3v-1c1.5 0 3-.7 3.8-2 1 .4 2.1.4 3.1 0 .8 1.3 2.3 2 3.8 2v1l-7.5 4.3zm7.5-6.6c-1.7.1-3.2-.7-4-2.1.8-1.4 2.3-2.2 4-2.1v4.2z"/></svg>
+                        </div>
+                        <h3 class="skill-name">Node.js / Express</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-progress="85%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 6 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon-wrapper git-icon">
+                            <svg class="skill-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.3 10.9L13.1.7C12.7.3 12 .1 11.5.1s-1.1.2-1.6.7L6.6 4.1l3.3 3.3c.4-.1.8-.2 1.3-.2.8 0 1.6.3 2.2.9.6.6.9 1.4.9 2.2 0 .5-.1.9-.3 1.3L17.3 15c.4-.2.8-.3 1.3-.3 1.2 0 2.2 1 2.2 2.2s-1 2.2-2.2 2.2-2.2-1-2.2-2.2c0-.5.2-.9.4-1.3l-3.1-3.1c-.4.2-.8.3-1.3.3s-.9-.1-1.3-.3L7.7 15c.2.4.3.8.3 1.3 0 1.2-1 2.2-2.2 2.2S3.6 17.5 3.6 16.3s1-2.2 2.2-2.2c.5 0 .9.2 1.3.4l3.1-3.1c-.2-.4-.3-.8-.3-1.3s.1-.9.3-1.3L7 5.5l-6.3 6.3c-.4.4-.6 1-.6 1.6s.2 1.1.7 1.6l10.2 10.2c.4.4 1 .7 1.6.7s1.1-.2 1.6-.7l9.2-9.2c.4-.4.6-1 .6-1.6s-.2-1.1-.7-1.6z"/></svg>
+                        </div>
+                        <h3 class="skill-name">Git & Github</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-progress="95%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 7 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon-wrapper figma-icon">
+                            <svg class="skill-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C8.7 0 6 2.7 6 6v3c0 3.3 2.7 6 6 6h3V6c0-3.3-2.7-6-6-6zm0 15c-3.3 0-6 2.7-6 6s2.7 6 6 6 6-2.7 6-6v-6h-6zm6-6c0-1.7-1.3-3-3-3s-3 1.3-3 3 1.3 3 3 3 3-1.3 3-3z"/></svg>
+                        </div>
+                        <h3 class="skill-name">Figma</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-progress="88%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 8 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-icon-wrapper ui-icon">
+                            <svg class="skill-svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm1 15.5h-2v-2h2v2zm0-4h-2v-6h2v6z"/></svg>
+                        </div>
+                        <h3 class="skill-name">UI/UX Design</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-progress="94%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Offerings</span>
+                    <h2 class="section-title">What I Can Do For You</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" /></svg>
+                        </div>
+                        <h3 class="service-title">Web Development</h3>
+                        <p class="service-desc">Clean, semantic, structured coding using the absolute latest web technologies. Fully custom, semantic builds optimized for lightning-fast delivery.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" /></svg>
+                        </div>
+                        <h3 class="service-title">UI/UX Design</h3>
+                        <p class="service-desc">Creating layouts based on design psychology. Every dynamic transition, spatial layout, and choice of typography is constructed to drive deep user engagement.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                        </div>
+                        <h3 class="service-title">Frontend Development</h3>
+                        <p class="service-desc">Pixel-perfect conversions from Figma. Highly componentized logic with complex state management designed to stay responsive on all screens.</p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" /></svg>
+                        </div>
+                        <h3 class="service-title">Backend Development</h3>
+                        <p class="service-desc">Solid API infrastructures, complex database management, and fast security layer handling. Building performance-tuned servers from scratch.</p>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                        </div>
+                        <h3 class="service-title">Responsive Design</h3>
+                        <p class="service-desc">Developing architectures that automatically adapt beautifully across any device screen, from large 4K screens down to smartwatches.</p>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                        </div>
+                        <h3 class="service-title">Systems Maintenance</h3>
+                        <p class="service-desc">Continuous support, performance audits, and modern optimizations to make sure your applications run at peak performance over time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section bg-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">My Recent Masterpieces</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <!-- Gallery Filters -->
+                <div class="filter-wrapper reveal">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web-apps">Web Apps</button>
+                    <button class="filter-btn" data-filter="ui-design">UI Design</button>
+                    <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                </div>
+
+                <!-- Projects Gallery -->
+                <div class="projects-gallery">
+                    <!-- Project 1 -->
+                    <div class="project-card reveal" data-category="web-apps">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Fintech Dashboard" class="project-img" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="btn btn-primary ripple-btn" target="_blank">Demo</a>
+                                    <a href="#" class="btn btn-secondary ripple-btn" target="_blank">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Web Apps</span>
+                            <h3 class="project-title">Apex Fintech Analytics</h3>
+                            <p class="project-desc">A premium SaaS analytics dashboard featuring real-time financial tracking systems, modular components, and beautiful custom chart representations.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>D3.js</span>
+                                <span>Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card reveal" data-category="ui-design">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="E-Commerce Interface" class="project-img" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="btn btn-primary ripple-btn" target="_blank">Demo</a>
+                                    <a href="#" class="btn btn-secondary ripple-btn" target="_blank">Figma</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">UI Design</span>
+                            <h3 class="project-title">HyperLux E-Commerce</h3>
+                            <p class="project-desc">Interactive high-fidelity design system and interface layout made for high-end fashion boutiques to optimize conversion rates.</p>
+                            <div class="project-tags">
+                                <span>Figma</span>
+                                <span>UX Research</span>
+                                <span>Prototyping</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card reveal" data-category="javascript">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80" alt="Quantum Engine" class="project-img" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="btn btn-primary ripple-btn" target="_blank">Demo</a>
+                                    <a href="#" class="btn btn-secondary ripple-btn" target="_blank">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">JavaScript</span>
+                            <h3 class="project-title">Veloce Physics Engine</h3>
+                            <p class="project-desc">A highly robust 2D physics simulation library built using 100% pure vanilla modern JavaScript and Canvas API with no external libraries.</p>
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>HTML5 Canvas</span>
+                                <span>Math</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card reveal" data-category="web-apps">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Collaboration Platform" class="project-img" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="btn btn-primary ripple-btn" target="_blank">Demo</a>
+                                    <a href="#" class="btn btn-secondary ripple-btn" target="_blank">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Web Apps</span>
+                            <h3 class="project-title">Synapse Team Hub</h3>
+                            <p class="project-desc">A modern collaboration workspace featuring real-time collaborative notes, team chat hubs, and fast kanban dashboard interfaces.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>WebSockets</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Timeline</span>
+                    <h2 class="section-title">Experience & Education</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023 - Present</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Principal Frontend Architect</h3>
+                            <h4 class="timeline-subtitle">Stellar Tech Systems, San Francisco</h4>
+                            <p class="timeline-text">Leading the design implementation and frontend system architecture for next-generation Cloud platforms, directly supervising 14 senior engineers.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2019 - 2023</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Lead UI/UX Engineer</h3>
+                            <h4 class="timeline-subtitle">InnoWave Digital Agency</h4>
+                            <p class="timeline-text">Pioneered award-winning responsive design workflows. Handled key development initiatives for fortune 500 tech businesses with massive active scaling setups.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2015 - 2019</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Senior Creative Architect</h3>
+                            <h4 class="timeline-subtitle">ByteForge Solutions</h4>
+                            <p class="timeline-text">Engineered production-grade web platforms with React and Node. Developed scalable UI/UX components and fast database queries.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2011 - 2015</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Bachelor of Science in Computer Science</h3>
+                            <h4 class="timeline-subtitle">Apex University of Technology</h4>
+                            <p class="timeline-text">Specialized in human-computer interaction models, software design, modern computing structures, and graphic interface layouts.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section bg-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Reviews</span>
+                    <h2 class="section-title">What Clients Say</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card reveal">
+                        <div class="testi-header">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Sarah Connor" class="testi-avatar" loading="lazy">
+                            <div class="testi-meta">
+                                <h3 class="testi-name">Sarah Connor</h3>
+                                <p class="testi-role">Product Director, ApexFlow</p>
+                            </div>
+                        </div>
+                        <div class="rating">★★★★★</div>
+                        <p class="testi-text">"Working with Alex was a complete transformation for our product. His rare capability to balance elegant design aesthetics with high-performance code output is unparalleled."</p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card reveal">
+                        <div class="testi-header">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80" alt="David Miller" class="testi-avatar" loading="lazy">
+                            <div class="testi-meta">
+                                <h3 class="testi-name">David Miller</h3>
+                                <p class="testi-role">Technical Founder, ByteLab</p>
+                            </div>
+                        </div>
+                        <div class="rating">★★★★★</div>
+                        <p class="testi-text">"Alex didn't just build our dashboard — he redesigned our entire design system process. The frontend code is clean, well-tested, and runs perfectly on all devices."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's Create Magic</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info-panel reveal-left">
+                        <h3 class="contact-subtitle">Contact Information</h3>
+                        <p class="contact-desc-text">Have an exciting idea or looking to scale your engineering team? Shoot me a message and let's work together.</p>
+
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                                </div>
+                                <div class="info-details">
+                                    <h4>Email Me</h4>
+                                    <p>bropeter123@gmail.com</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
+                                </div>
+                                <div class="info-details">
+                                    <h4>Call Me</h4>
+                                    <p>0594865392</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                                </div>
+                                <div class="info-details">
+                                    <h4>My Location</h4>
+                                    <p>Akim Asene Aboabo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Map Placeholder -->
+                        <div class="map-placeholder">
+                            <span class="map-tag">Interactive Map Integration Panel</span>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form class="contact-form reveal-right" id="contact-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <input type="text" id="form-name" required placeholder=" " class="form-input">
+                                <label for="form-name" class="form-label">Full Name</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="form-email" required placeholder=" " class="form-input">
+                                <label for="form-email" class="form-label">Email Address</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="form-subject" required placeholder=" " class="form-input">
+                            <label for="form-subject" class="form-label">Project Subject</label>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="form-message" required placeholder=" " class="form-input text-area"></textarea>
+                            <label for="form-message" class="form-label">Tell Me About Your Project</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary ripple-btn form-submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <span class="logo-accent">&lt;</span>Creative<span class="logo-accent">/&gt;</span>
+                </a>
+                <p class="footer-desc">Crafting computational systems that work perfectly and designs that visually captivate audiences globally.</p>
+            </div>
+
+            <div class="footer-links-group">
+                <h4 class="footer-title">Navigation</h4>
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                </div>
+            </div>
+
+            <div class="footer-social-group">
+                <h4 class="footer-title">Follow Me</h4>
+                <div class="social-icons">
+                    <!-- GitHub -->
+                    <a href="#" aria-label="Github Profile" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    </a>
+                    <!-- LinkedIn -->
+                    <a href="#" aria-label="LinkedIn Profile" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <!-- Instagram -->
+                    <a href="#" aria-label="Instagram Profile" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Alex Rivera. All rights reserved. Crafted with clean computational layouts.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top" class="back-to-top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <!-- Script Entrypoint -->
+    <script src="script.js"></script>
+</body>
+</html>
